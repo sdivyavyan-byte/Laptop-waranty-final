@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="RunHundredTests" time="0.089" tests="110" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/sdivyatrisni/Desktop/laptop warranty/target/test-classes:/Users/sdivyatrisni/Desktop/laptop warranty/target/classes:/Users/sdivyatrisni/.m2/repository/org/junit/jupiter/junit-jupiter/5.9.3/junit-jupiter-5.9.3.jar:/Users/sdivyatrisni/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3.jar:/Users/sdivyatrisni/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/Users/sdivyatrisni/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar:/Users/sdivyatrisni/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/sdivyatrisni/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.3/junit-jupiter-params-5.9.3.jar:/Users/sdivyatrisni/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3.jar:/Users/sdivyatrisni/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/25.0.1/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/sdivyatrisni/Desktop/laptop warranty/target/surefire/surefirebooter-20251204150534039_3.jar /Users/sdivyatrisni/Desktop/laptop warranty/target/surefire 2025-12-04T15-05-33_965-jvmRun1 surefire-20251204150534039_1tmp surefire_0-20251204150534039_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="RunHundredTests"/>
+    <property name="surefire.test.class.path" value="/Users/sdivyatrisni/Desktop/laptop warranty/target/test-classes:/Users/sdivyatrisni/Desktop/laptop warranty/target/classes:/Users/sdivyatrisni/.m2/repository/org/junit/jupiter/junit-jupiter/5.9.3/junit-jupiter-5.9.3.jar:/Users/sdivyatrisni/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3.jar:/Users/sdivyatrisni/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/Users/sdivyatrisni/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar:/Users/sdivyatrisni/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/sdivyatrisni/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.3/junit-jupiter-params-5.9.3.jar:/Users/sdivyatrisni/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3.jar:/Users/sdivyatrisni/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/sdivyatrisni"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/25.0.1/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/sdivyatrisni/Desktop/laptop warranty"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/sdivyatrisni/Desktop/laptop warranty/target/surefire/surefirebooter-20251204150534039_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="25.0.1"/>
+    <property name="user.name" value="sdivyatrisni"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.6.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/sdivyatrisni/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/06/6n3_z8k97cv5w_fw6xww6nw00000gn/T/"/>
+    <property name="java.version" value="25.0.1"/>
+    <property name="user.dir" value="/Users/sdivyatrisni/Desktop/laptop warranty"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/sdivyatrisni/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="25.0.1"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[1]" classname="RunHundredTests" time="0.022"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[2]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[3]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[4]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[5]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[6]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[7]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[8]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[9]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[10]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[11]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[12]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[13]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[14]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[15]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[16]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[17]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[18]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[19]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[20]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[21]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[22]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[23]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[24]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[25]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[26]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[27]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[28]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[29]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[30]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[31]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[32]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[33]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[34]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[35]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[36]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[37]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[38]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[39]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[40]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[41]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[42]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[43]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[44]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[45]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[46]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[47]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[48]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[49]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[50]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[51]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[52]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[53]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[54]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[55]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[56]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[57]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[58]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[59]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[60]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[61]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[62]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[63]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[64]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[65]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[66]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[67]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[68]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[69]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[70]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[71]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[72]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[73]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[74]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[75]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[76]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[77]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[78]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[79]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[80]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[81]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[82]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[83]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[84]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[85]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[86]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[87]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[88]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[89]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[90]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[91]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[92]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[93]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[94]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[95]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[96]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[97]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[98]" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[99]" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegister100UsersRepeated(RepetitionInfo)[100]" classname="RunHundredTests" time="0"/>
+  <testcase name="testValidateLoginStatusCodes" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testUserDeletionAndRetrieval" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testRegistrationWithSpecialCharacters" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegistrationWithMaximalValues" classname="RunHundredTests" time="0"/>
+  <testcase name="testAllFieldsPreserved" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testBasicUserRegistration" classname="RunHundredTests" time="0"/>
+  <testcase name="testSuccessfulLoginWithCorrectCredentials" classname="RunHundredTests" time="0"/>
+  <testcase name="testRegistrationWithMinimalValues" classname="RunHundredTests" time="0.001"/>
+  <testcase name="testLoginFailsWithIncorrectPassword" classname="RunHundredTests" time="0"/>
+  <testcase name="testLoginFailsForNonExistentUser" classname="RunHundredTests" time="0"/>
+</testsuite>
